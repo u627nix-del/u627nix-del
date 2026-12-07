@@ -16,6 +16,8 @@ Spatial data · Urban network analysis · Smart city · Balanced regional develo
 
 - **Customized commercial district analysis and GIS database construction for Namyangju City** — Namyangju City, through the University of Seoul Industry-Academic Cooperation Foundation (2026) · Research Assistant
   - Delineated 107 commercial districts citywide and built automated per-district reports: telecom-based resident/worker/floating population, card sales, business openings and closures, and eligibility for legal shopping-district designation
+- **A study on urban networks and influence based on inter-city relatedness** — National Research Foundation of Korea, funded by the Ministry of Science and ICT (May 2024–present) · Student Researcher
+- **Development of big data–based AI urban planning technology** — Ministry of Land, Infrastructure and Transport (Jun.–Dec. 2024) · Student Researcher
 
 ## Publications
 
