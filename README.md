@@ -24,6 +24,7 @@ Spatial data · Urban network analysis · Smart city · Balanced regional develo
 ## Education
 
 - **University of Seoul**, Seoul, Korea — M.S. student, Department of Urban Planning and Design (도시공학과)
+  - [Economic Development and Spatial Planning Lab (EDSP)](https://sites.google.com/view/edsp-uos/home)
 - **Hanbat National University**, Daejeon, Korea — B.S., Department of Urban Engineering (도시공학과)
 
 ## Awards
