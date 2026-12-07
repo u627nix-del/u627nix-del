@@ -1,6 +1,6 @@
 # Jiseok Lee
 
-Urban & real estate data analyst · Seoul, South Korea
+M.S. student in Urban Planning and Design, University of Seoul · Urban & real estate data analysis
 
 Spatial data · Urban network analysis · Smart city · Balanced regional development · Redevelopment & site selection
 
@@ -23,7 +23,8 @@ Spatial data · Urban network analysis · Smart city · Balanced regional develo
 
 ## Education
 
-- **Hanbat National University**, Daejeon, Korea — B.S. candidate, Department of Civil and Environmental Engineering (2020–present)
+- **University of Seoul**, Seoul, Korea — M.S. student, Department of Urban Planning and Design (도시공학과)
+- **Hanbat National University**, Daejeon, Korea — B.S., Department of Urban Engineering (도시공학과)
 
 ## Awards
 
