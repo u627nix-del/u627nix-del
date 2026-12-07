@@ -2,7 +2,7 @@
 
 Urban & real estate data analyst · Seoul, South Korea
 
-Spatial data · Urban networks · Redevelopment & site selection
+Spatial data · Urban network analysis · Smart city · Balanced regional development · Redevelopment & site selection
 
 ## Projects
 
@@ -16,3 +16,27 @@ Spatial data · Urban networks · Redevelopment & site selection
 
 - **Lee, J.-S.**, & Baek, H. (2026). Spatial core configuration of the hyperlink-derived inter-municipal information network. *Journal of the Korean Geographical Society*, 61(1), 84–98. [[KCI]](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003315568)
 - Baek, H.-J., & **Lee, J.-S.** (2026). Spatial changes in inter-city research collaboration networks: Evidence from national R&D data, 2015 and 2023. *Journal of Korea Planning Association*, 61(1), 128–141. [[DOI]](https://doi.org/10.17208/jkpa.2026.02.61.1.128)
+
+## Conference Presentations
+
+- **Lee, J.-S.**, Oh, J.-W., & Baek, H.-J. (2025, April). Changes in the national spatial structure through R&D collaboration networks (in Korean). Korea Planning Association Conference, Seoul, Korea. Oral presentation.
+
+## Education
+
+- **Hanbat National University**, Daejeon, Korea — B.S. candidate, Department of Civil and Environmental Engineering (2020–present)
+
+## Awards
+
+- Gold Prize, 2024 International Capstone Design (Hanbat National University & Chiang Mai University), Dec. 2024
+- Grand Prize (최우수상), 2024 Hanbat National University Capstone Design Competition, LINK 3.0, Nov. 2024
+- Hanbat Outstanding Talent Award, Hanbat National University, Feb. 2025
+
+## Certifications
+
+- Engineer Urban Planning (도시계획기사)
+
+## Skills
+
+- **Data & analysis**: Python (Jupyter, Anaconda, Google Colab), SPSS
+- **GIS**: QGIS, ArcGIS
+- **Design & CAD**: AutoCAD, Adobe Illustrator, Adobe Photoshop, Lumion
