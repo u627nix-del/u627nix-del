@@ -12,6 +12,11 @@ Spatial data · Urban network analysis · Smart city · Balanced regional develo
   - Hourly news collection with automatic stage-event detection (approvals, groundbreaking, contractor selection, disputes)
   - Built entirely from public data; static site on GitHub Pages
 
+## Research Projects
+
+- **Customized commercial district analysis and GIS database construction for Namyangju City** — Namyangju City, through the University of Seoul Industry-Academic Cooperation Foundation (2026) · Research Assistant
+  - Delineated 107 commercial districts citywide and built automated per-district reports: telecom-based resident/worker/floating population, card sales, business openings and closures, and eligibility for legal shopping-district designation
+
 ## Publications
 
 - **Lee, J.-S.**, & Baek, H. (2026). Spatial core configuration of the hyperlink-derived inter-municipal information network. *Journal of the Korean Geographical Society*, 61(1), 84–98. [[KCI]](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003315568)
