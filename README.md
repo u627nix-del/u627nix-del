@@ -38,6 +38,7 @@ Spatial data · Urban network analysis · Smart city · Balanced regional develo
 ## Awards
 
 - Best Paper Award (우수논문상), Korean Regional Science Association 2026 Fall Conference, Dec. 2026
+- Excellence Award (우수), Graduate Research Capacity Enhancement Program (Spring 2026), University of Seoul, 2026 — "Selective buffering role of non-capital-region metropolitan cities and the destination choice of out-migrants from county areas"
 - Hanbat Outstanding Talent Award, Hanbat National University, Feb. 2025
 - Gold Prize, 2024 International Capstone Design (Hanbat National University & Chiang Mai University), Dec. 2024
 - Grand Prize (최우수상), 2024 Hanbat National University Capstone Design Competition, LINK 3.0, Nov. 2024
