@@ -26,6 +26,7 @@ Spatial data · Urban network analysis · Smart city · Balanced regional develo
 
 ## Conference Presentations
 
+- **Lee, J.-S.**, & Woo, M. (2026, December). The effect of functional connectivity on urban vitality: Evidence from Seoul living-mobility big data (in Korean). Korean Regional Science Association Fall Conference, Ulsan, Korea. Oral presentation. **Best Paper Award**
 - **Lee, J.-S.**, Oh, J.-W., & Baek, H.-J. (2025, April). Changes in the national spatial structure through R&D collaboration networks (in Korean). Korea Planning Association Conference, Seoul, Korea. Oral presentation.
 
 ## Education
@@ -36,9 +37,10 @@ Spatial data · Urban network analysis · Smart city · Balanced regional develo
 
 ## Awards
 
+- Best Paper Award (우수논문상), Korean Regional Science Association 2026 Fall Conference, Dec. 2026
+- Hanbat Outstanding Talent Award, Hanbat National University, Feb. 2025
 - Gold Prize, 2024 International Capstone Design (Hanbat National University & Chiang Mai University), Dec. 2024
 - Grand Prize (최우수상), 2024 Hanbat National University Capstone Design Competition, LINK 3.0, Nov. 2024
-- Hanbat Outstanding Talent Award, Hanbat National University, Feb. 2025
 
 ## Certifications
 
